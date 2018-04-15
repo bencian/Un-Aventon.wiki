@@ -4,3 +4,6 @@
 * [Entrevista E2 22/03/2018](https://docs.google.com/document/d/1OQxmgCGE1mqO_0kLhRzHzF8n_a0jdJNKxWBAWnzPo1Y/edit?usp=sharing) 
 * [Cuestionario C1](https://docs.google.com/document/d/1DPg8dvsc5WoQIDRRpoptJGt9lVz0dyloahOpNqeDnUI/edit?usp=sharing) 
 * [Cuestionario C2](https://docs.google.com/document/d/1_q3oZ3C4LgKtmn51tZftC8LDCGcZfFe1MxqOjMt1pbw/edit?usp=sharing) 
+
+# Entrega 2:
+* [Diseño de datos DER](https://docs.google.com/document/d/1X3kA4orPyt6JPE5eC28uJLZv52WieLugQG_LpgkXTJQ/edit?usp=sharing)
