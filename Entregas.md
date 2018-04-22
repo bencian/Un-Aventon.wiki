@@ -7,3 +7,5 @@
 
 # Entrega 2:
 * [Diseño de datos DER](https://docs.google.com/document/d/1X3kA4orPyt6JPE5eC28uJLZv52WieLugQG_LpgkXTJQ/edit?usp=sharing)
+* [Plan de Gestión de Proyecto PGP](https://docs.google.com/document/d/1OjCOhdS1VGuGKeEsveflj8UiCoZOs0-Lb84X3FdiA1Q/edit?usp=sharing)
+*[Anexo de Administración del Tratamiento de Riesgos](https://docs.google.com/document/d/1uObM9wip_FLZjPjIRZljwlF5zU4OikjLwkfQexn7xsI/edit?usp=sharing)
