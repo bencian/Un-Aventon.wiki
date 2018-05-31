@@ -6,7 +6,14 @@
 
 16-5: Continuamos familiarizándonos con PHP. Ya pudimos realizar algunas vistas de varias de la HU, como por ejemplo "registrar vehículo", "iniciar sesión", "registrarse" pero aun faltan la validaciones. Mañana tenemos otra reunión, esta vez presencial en la que mostraremos el progreso.
 
-17-5: Mostramos el progreso ante la ayudante y consultamos algunas cuestiones de desarrollo (sobre todo validaciones).
+17-5: Mostramos el progreso ante la cliente y consultamos algunas cuestiones de desarrollo (sobre todo validaciones).
 
 21-5: Se continuó el desarrollo de las validaciones de la manera en que lo consultamos y, de esta manera, se terminaron las primeras HU. No hubo problema con el acceso a la BD. De a poco le fuimos agarrando la mano a PHP, faltan algunas cosas de diseño como la parte de "paginar". Seguiremos trabajando para llevar algunas HU mas terminadas a la reunión presencial del 24-5.
 
+24-5: Consultamos con el cliente las HU que teníamos realizadas y recibimos las criticas en cuanto a lo tenemos realizado hasta el momento. Se prestó especial atención al diseño de la BD y nos dimos cuenta de que un posible error puntual que podía traer problemas mas adelante, continuaremos el desarrollo y veremos si esto nos afectará
+
+25-5: Continuamos el desarrollo de lo charlado con el cliente en la jornada de ayer. Nos encontramos con problemas a la hora de hacer un paginado, investigaremos lo necesario para aprender a dominar esta técnica y utilizarla en el sistema.
+
+28-5: Faltan solo 5 HU para terminar con lo planeado para la 1era Demo, lo bueno es que son 4, lo malo es que 1 (publicar viaje) esta calificada con el nivel mas difícil de desarrollar y 2, con el segundo mas difícil, en los próximos días intentaremos realizarlas prestando mayor atención en el "publicar viaje". 
+
+30-5: Logramos terminar el "publicar viaje" satisfactoriamente. Queda solo un dia para la 1era demo, faltan terminar 2 HU y aun tenemos problema con realizar un paginado decente. Tuvimos que cambiar la BD, por "error" descubierto el 25-5, ya que nos dimos cuenta de alguna cosa que estaba mal diseñada y perdimos tiempo en ello. Para finalizar, confiamos en llegar con lo estimado para la demo y de no ser así, faltaran ajustar algunos detalles.
