@@ -45,8 +45,7 @@ No se presentaron problemas hasta el momento.
 Se estuvo realizando refactoring del codigo.
 
 2) ¿En qué estamos trabajando hoy?
-Se continua trabajando en el refactoring del codigo, se espera finalizarlo en breve.
-Finalizado el refactoring se comenzara con la correccion de las historias de husuario rechazadas.
+Se continua trabajando en el refactoring del codigo, se espera finalizarlo en breve. Finalizado el refactoring se comenzara con la correccion de las historias de husuario rechazadas.
 
 3) ¿Qué problemas impiden nuestro progreso?
 El proceso de refactoring esta llevando mas tiempo del pensado inicialmente.
