@@ -62,5 +62,5 @@ Se estuvo realizando refactoring del codigo.
 2) ¿En qué estamos trabajando hoy?
 Se finalizo el refactoring del codigo, y se comenzo a corregir lo indicado por el cliente en las historias referida a eliminar vehiculos y a implementar la historia de usuario de 'Ver publicacion'
 
-3) ¿Qué problemas impiden uestro progreso?
+3) ¿Qué problemas impiden nuestro progreso?
 Durante el desarrollo de las nuevas funcionalidades se encontraron pequenos bugs generados durante la refactorizacion del codigo.
