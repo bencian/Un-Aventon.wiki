@@ -17,3 +17,49 @@
 28-5: Faltan solo 5 HU para terminar con lo planeado para la 1era Demo, lo bueno es que son 4, lo malo es que 1 (publicar viaje) esta calificada con el nivel mas difícil de desarrollar y 2, con el segundo mas difícil, en los próximos días intentaremos realizarlas prestando mayor atención en el "publicar viaje". 
 
 30-5: Logramos terminar el "publicar viaje" satisfactoriamente. Queda solo un dia para la 1era demo, faltan terminar 2 HU y aun tenemos problema con realizar un paginado decente. Tuvimos que cambiar la BD, por "error" descubierto el 25-5, ya que nos dimos cuenta de alguna cosa que estaba mal diseñada y perdimos tiempo en ello. Para finalizar, confiamos en llegar con lo estimado para la demo y de no ser así, faltaran ajustar algunos detalles.
+
+
+
+
+07/06/18
+
+1) ¿En qué se trabajo ayer?
+Se comenzo a refactorizar el codigo para una mejor organizacion y optimizacion del trabajo en grupo.
+Se charlo en cuanto a posibles soluciones con respecto a las historias de usuario rechazadas.
+
+2) ¿En qué estamos trabajando hoy?
+Se definio las historias de usuario a implementar en el scrum actual.
+Se hablo de las historias rechazadas, con el objetivo de definir los elementos a corregir y de organizarnos en la finalizacion de las mismas
+Se resolvio que ante la baja de vehiculos, que en caso de existir viajes con el vehiculo a eliminar, se informe al usuario si posee viajes registrados con ese vehiculo y de la opcion de borrarlos automaticamente, con la penalidad correspondiente por los copilotos aceptados.
+
+Se esta refactorizando el codigo para una optimizacion del trabajo. Cuando se finalice el proceso se comenzaran a corregir las historias de usuario rechazadas.
+
+3) ¿Qué problemas impiden nuestro progreso?
+No se presentaron problemas hasta el momento.
+
+
+
+10/06/18
+
+1) ¿En qué se trabajo ayer?
+Se estuvo realizando refactoring del codigo.
+
+2) ¿En qué estamos trabajando hoy?
+Se continua trabajando en el refactoring del codigo, se espera finalizarlo en breve.
+Finalizado el refactoring se comenzara con la correccion de las historias de husuario rechazadas.
+
+3) ¿Qué problemas impiden nuestro progreso?
+El proceso de refactoring esta llevando mas tiempo del pensado inicialmente.
+
+
+
+12/06/18
+
+1) ¿En qué se trabajo ayer?
+Se estuvo realizando refactoring del codigo.
+
+2) ¿En qué estamos trabajando hoy?
+Se finalizo el refactoring del codigo, y se comenzo a corregir lo indicado por el cliente en las historias referida a eliminar vehiculos y a implementar la historia de usuario de 'Ver publicacion'
+
+3) ¿Qué problemas impiden uestro progreso?
+Durante el desarrollo de las nuevas funcionalidades se encontraron pequenos bugs generados durante la refactorizacion del codigo.
