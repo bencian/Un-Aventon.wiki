@@ -1,3 +1,5 @@
+Scrum 1:
+
 10-5: Se comenzó con la planificación del sistema, cada uno de los integrantes votamos una "nivel de dificultad" para c/u de las HU. El único "inconveniente" que surgió fue que no siempre pudimos ponernos de acuerdo en el puntaje de dificultad para alguna historia. Lo que haremos de ahora en mas es comenzar con las HU correspondientes al primer sprint.
 
 
@@ -18,7 +20,7 @@
 
 30-5: Logramos terminar el "publicar viaje" satisfactoriamente. Queda solo un dia para la 1era demo, faltan terminar 2 HU y aun tenemos problema con realizar un paginado decente. Tuvimos que cambiar la BD, por "error" descubierto el 25-5, ya que nos dimos cuenta de alguna cosa que estaba mal diseñada y perdimos tiempo en ello. Para finalizar, confiamos en llegar con lo estimado para la demo y de no ser así, faltaran ajustar algunos detalles.
 
-
+Scrum 2:
 
 
 07/06/18
