@@ -64,3 +64,33 @@ Se finalizo el refactoring del codigo, y se comenzo a corregir lo indicado por e
 
 3) ¿Qué problemas impiden nuestro progreso?
 Durante el desarrollo de las nuevas funcionalidades se encontraron pequenos bugs generados durante la refactorizacion del codigo.
+
+
+Daily meeting 14/06/18
+
+1) ¿En qué se trabajo ayer?
+Se solucionaron los bugs generados por la refactorizacion del codigo.
+
+2) ¿En qué estamos trabajando hoy?
+Se trato con la clienta ciertos puntos a definir sobre la hustoria de usuario de eliminar un vehiculo y publicar un viaje periodico.
+Se modifico el eliminar vehiculo para que se descuente un punto por viaje con postulantes aceptados al eliminar un vehiculo, como se discutio con la clienta.
+
+3) ¿Qué problemas impiden mi progreso?
+Durante la charla se detecto un problema en la implementacion del ver publicacion.
+
+
+
+Daily meeting 17/06/18
+
+1) ¿En qué se trabajo ayer?
+Se estuvo trabajando en solucionar el error encontrado en el ver publicacion
+
+2) ¿En qué estamos trabajando hoy?
+Hoy se trabajo en el postularse a un viaje, mejorando la interfaz grafica tal como lo indico la clienta y en la finalizacion de la publicaion de un viaje periodico.
+Se planteo modificar el modelo de datos para mejorar el diseno y la eficiencia del sistema.
+
+3) ¿Qué problemas impiden mi progreso?
+En caso de modificar el modelo de datos vamos a tener que modificar parte del codigo ya escrito. Si embargo la modificacion seria conveniente a largo plazo, ya que generara una mayor simpleza en el desarrollo de otros elementos.
+
+
+
