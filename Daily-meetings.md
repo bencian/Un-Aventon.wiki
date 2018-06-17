@@ -20,10 +20,10 @@ Scrum 1:
 
 30-5: Logramos terminar el "publicar viaje" satisfactoriamente. Queda solo un dia para la 1era demo, faltan terminar 2 HU y aun tenemos problema con realizar un paginado decente. Tuvimos que cambiar la BD, por "error" descubierto el 25-5, ya que nos dimos cuenta de alguna cosa que estaba mal diseñada y perdimos tiempo en ello. Para finalizar, confiamos en llegar con lo estimado para la demo y de no ser así, faltaran ajustar algunos detalles.
 
-Scrum 2:
+## Scrum 2:
 
 
-07/06/18
+### 07/06/18
 
 1) ¿En qué se trabajo ayer?
 Se comenzo a refactorizar el codigo para una mejor organizacion y optimizacion del trabajo en grupo.
@@ -41,7 +41,7 @@ No se presentaron problemas hasta el momento.
 
 
 
-10/06/18
+### 10/06/18
 
 1) ¿En qué se trabajo ayer?
 Se estuvo realizando refactoring del codigo.
@@ -54,7 +54,7 @@ El proceso de refactoring esta llevando mas tiempo del pensado inicialmente.
 
 
 
-12/06/18
+### 12/06/18
 
 1) ¿En qué se trabajo ayer?
 Se estuvo realizando refactoring del codigo.
@@ -66,7 +66,7 @@ Se finalizo el refactoring del codigo, y se comenzo a corregir lo indicado por e
 Durante el desarrollo de las nuevas funcionalidades se encontraron pequenos bugs generados durante la refactorizacion del codigo.
 
 
-Daily meeting 14/06/18
+### 14/06/18
 
 1) ¿En qué se trabajo ayer?
 Se solucionaron los bugs generados por la refactorizacion del codigo.
@@ -80,7 +80,7 @@ Durante la charla se detecto un problema en la implementacion del ver publicacio
 
 
 
-Daily meeting 17/06/18
+### 17/06/18
 
 1) ¿En qué se trabajo ayer?
 Se estuvo trabajando en solucionar el error encontrado en el ver publicacion
