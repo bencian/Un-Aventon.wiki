@@ -72,7 +72,7 @@ Durante el desarrollo de las nuevas funcionalidades se encontraron pequenos bugs
 Se solucionaron los bugs generados por la refactorizacion del codigo.
 
 2) ¿En qué estamos trabajando hoy?
-Se trato con la clienta ciertos puntos a definir sobre la hustoria de usuario de eliminar un vehiculo y publicar un viaje periodico.
+Se trato con la clienta ciertos puntos a definir sobre la historia de usuario de eliminar un vehiculo y publicar un viaje periodico.
 Se modifico el eliminar vehiculo para que se descuente un punto por viaje con postulantes aceptados al eliminar un vehiculo, como se discutio con la clienta.
 
 3) ¿Qué problemas impiden mi progreso?
