@@ -26,10 +26,12 @@ Scrum 1:
 ### Jueves - 07/06/18
 
 1) ¿En qué se trabajo ayer?
+
 Se comenzo a refactorizar el codigo para una mejor organizacion y optimizacion del trabajo en grupo.
 Se charlo en cuanto a posibles soluciones con respecto a las historias de usuario rechazadas.
 
 2) ¿En qué estamos trabajando hoy?
+
 Se definio las historias de usuario a implementar en el scrum actual.
 Se hablo de las historias rechazadas, con el objetivo de definir los elementos a corregir y de organizarnos en la finalizacion de las mismas
 Se resolvio que ante la baja de vehiculos, que en caso de existir viajes con el vehiculo a eliminar, se informe al usuario si posee viajes registrados con ese vehiculo y de la opcion de borrarlos automaticamente, con la penalidad correspondiente por los copilotos aceptados.
@@ -37,6 +39,7 @@ Se resolvio que ante la baja de vehiculos, que en caso de existir viajes con el 
 Se esta refactorizando el codigo para una optimizacion del trabajo. Cuando se finalice el proceso se comenzaran a corregir las historias de usuario rechazadas.
 
 3) ¿Qué problemas impiden nuestro progreso?
+
 No se presentaron problemas hasta el momento.
 
 
@@ -44,12 +47,15 @@ No se presentaron problemas hasta el momento.
 ### Domingo - 10/06/18
 
 1) ¿En qué se trabajo ayer?
+
 Se estuvo realizando refactoring del codigo.
 
 2) ¿En qué estamos trabajando hoy?
+
 Se continua trabajando en el refactoring del codigo, se espera finalizarlo en breve. Finalizado el refactoring se comenzara con la correccion de las historias de husuario rechazadas.
 
 3) ¿Qué problemas impiden nuestro progreso?
+
 El proceso de refactoring esta llevando mas tiempo del pensado inicialmente.
 
 
@@ -57,25 +63,32 @@ El proceso de refactoring esta llevando mas tiempo del pensado inicialmente.
 ### Martes - 12/06/18
 
 1) ¿En qué se trabajo ayer?
+
 Se estuvo realizando refactoring del codigo.
 
 2) ¿En qué estamos trabajando hoy?
+
 Se finalizo el refactoring del codigo, y se comenzo a corregir lo indicado por el cliente en las historias referida a eliminar vehiculos y a implementar la historia de usuario de 'Ver publicacion'
 
 3) ¿Qué problemas impiden nuestro progreso?
+
 Durante el desarrollo de las nuevas funcionalidades se encontraron pequenos bugs generados durante la refactorizacion del codigo.
+
 
 
 ### Jueves - 14/06/18
 
 1) ¿En qué se trabajo ayer?
+
 Se solucionaron los bugs generados por la refactorizacion del codigo.
 
 2) ¿En qué estamos trabajando hoy?
+
 Se trato con la clienta ciertos puntos a definir sobre la historia de usuario de eliminar un vehiculo y publicar un viaje periodico.
 Se modifico el eliminar vehiculo para que se descuente un punto por viaje con postulantes aceptados al eliminar un vehiculo, como se discutio con la clienta.
 
 3) ¿Qué problemas impiden mi progreso?
+
 Durante la charla se detecto un problema en la implementacion del ver publicacion.
 
 
@@ -83,41 +96,53 @@ Durante la charla se detecto un problema en la implementacion del ver publicacio
 ### Domingo - 17/06/18
 
 1) ¿En qué se trabajo ayer?
+
 Se estuvo trabajando en solucionar el error encontrado en el ver publicacion
 
 2) ¿En qué estamos trabajando hoy?
+
 Hoy se trabajo en el postularse a un viaje, mejorando la interfaz grafica tal como lo indico la clienta y en la finalizacion de la publicaion de un viaje periodico.
 Se planteo modificar el modelo de datos para mejorar el diseno y la eficiencia del sistema.
 
 3) ¿Qué problemas impiden mi progreso?
+
 En caso de modificar el modelo de datos vamos a tener que modificar parte del codigo ya escrito. Si embargo la modificacion seria conveniente a largo plazo, ya que generara una mayor simpleza en el desarrollo de otros elementos.
+
 
 
 ### Martes - 19/06/18
 
 1) ¿En qué se trabajo ayer?
+
 Se implementaron las historias correspondientes a postularse a un viaje y a eliminar un vehiculo.
 
 2) ¿En qué estamos trabajando hoy?
+
 Se comenzo el desarrollo de la hisoria de usuario de dar de baja una postulcacion, y se avanzo con el publicar viaje.
 Luego de la charla realizada con la clienta, en base a los modificaciones pactadas en la historia de publicar viaje referidas a los viajes periodicos, se decidio modificar el diseño del modelo de datos, para mejorar la eficiencia y simplicidad del mismo.
 
 3) ¿Qué problemas impiden mi progreso?
+
 El desarrollo delpublicar viaje resulto complejo y llevo mas tiempo del esperado inicialmente.
+
 
 
 ### Jueves - 21/06/18
 
 1) ¿En qué se trabajo ayer?
+
 Se implemento la historia correspodiente a ver la lista de postulados a un viaje.
 
-2) ¿En qué estamos trabajando hoy? 
+2) ¿En qué estamos trabajando hoy?
+
 Se estuvo trabajando en el ver publicacion, y en el eliminar y el aceptar postulados, se espera que en breve esten finalizados. 
 Se finalizo la publicacion de viajes.
 Se comenzo a desarrollar el listado de viajes publicados pendientes.
 
 3) ¿Qué problemas impiden mi progreso?
+
 No se presentaron problemas.
+
 
 
 ### Domingo - 24/06/18
@@ -127,6 +152,7 @@ No se presentaron problemas.
 2) ¿En qué estamos trabajando hoy?
 
 3) ¿Qué problemas impiden mi progreso? 
+
 
 
 ### Martes - 26/06/18
