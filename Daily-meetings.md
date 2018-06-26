@@ -23,7 +23,7 @@ Scrum 1:
 ## Scrum 2:
 
 
-### 07/06/18
+### Jueves - 07/06/18
 
 1) ¿En qué se trabajo ayer?
 Se comenzo a refactorizar el codigo para una mejor organizacion y optimizacion del trabajo en grupo.
@@ -41,7 +41,7 @@ No se presentaron problemas hasta el momento.
 
 
 
-### 10/06/18
+### Domingo - 10/06/18
 
 1) ¿En qué se trabajo ayer?
 Se estuvo realizando refactoring del codigo.
@@ -54,7 +54,7 @@ El proceso de refactoring esta llevando mas tiempo del pensado inicialmente.
 
 
 
-### 12/06/18
+### Martes - 12/06/18
 
 1) ¿En qué se trabajo ayer?
 Se estuvo realizando refactoring del codigo.
@@ -66,7 +66,7 @@ Se finalizo el refactoring del codigo, y se comenzo a corregir lo indicado por e
 Durante el desarrollo de las nuevas funcionalidades se encontraron pequenos bugs generados durante la refactorizacion del codigo.
 
 
-### 14/06/18
+### Jueves - 14/06/18
 
 1) ¿En qué se trabajo ayer?
 Se solucionaron los bugs generados por la refactorizacion del codigo.
@@ -80,7 +80,7 @@ Durante la charla se detecto un problema en la implementacion del ver publicacio
 
 
 
-### 17/06/18
+### Domingo - 17/06/18
 
 1) ¿En qué se trabajo ayer?
 Se estuvo trabajando en solucionar el error encontrado en el ver publicacion
@@ -93,7 +93,7 @@ Se planteo modificar el modelo de datos para mejorar el diseno y la eficiencia d
 En caso de modificar el modelo de datos vamos a tener que modificar parte del codigo ya escrito. Si embargo la modificacion seria conveniente a largo plazo, ya que generara una mayor simpleza en el desarrollo de otros elementos.
 
 
-### 19/06/18
+### Martes - 19/06/18
 
 1) ¿En qué se trabajo ayer?
 Se implementaron las historias correspondientes a postularse a un viaje y a eliminar un vehiculo.
@@ -106,7 +106,7 @@ Luego de la charla realizada con la clienta, en base a los modificaciones pactad
 El desarrollo delpublicar viaje resulto complejo y llevo mas tiempo del esperado inicialmente.
 
 
-### 21/06/18
+### Jueves - 21/06/18
 
 1) ¿En qué se trabajo ayer?
 Se implemento la historia correspodiente a ver la lista de postulados a un viaje.
@@ -117,4 +117,31 @@ Se finalizo la publicacion de viajes.
 Se comenzo a desarrollar el listado de viajes publicados pendientes.
 
 3) ¿Qué problemas impiden mi progreso?
+No se presentaron problemas.
+
+
+### Domingo - 24/06/18
+
+1) ¿En qué se trabajo ayer?
+
+2) ¿En qué estamos trabajando hoy?
+
+3) ¿Qué problemas impiden mi progreso? 
+
+
+### Martes - 26/06/18
+
+1) ¿En qué se trabajo ayer?
+Se finalizo el desarrollo  de la historia de husuario correspondiente a la modificacion de viajes
+ y al borrado de vehiculo.
+Se trabajo en la vista con la que se presentaran los comentarios, y se arreglaron otras cuestiones
+ de diseno de la interfaz charlados con la clienta.
+
+2) ¿En qué estamos trabajando hoy?
+Se termino de desarrollar la interfaz correspodiente al ver publicacion, y las funcionalidades para
+ postularse a un viaje, dar de baja una postulacion y ver la lista de los postulados a un viaje.
+Se modifica la interfaz correspondiente a los viajes buscados, para que el usuario pueda acceder a 
+la publicacion para ver los detalles, en vez de postularse directamente.
+
+3) ¿Qué problemas impiden mi progreso? 
 No se presentaron problemas.
