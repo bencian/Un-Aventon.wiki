@@ -93,4 +93,28 @@ Se planteo modificar el modelo de datos para mejorar el diseno y la eficiencia d
 En caso de modificar el modelo de datos vamos a tener que modificar parte del codigo ya escrito. Si embargo la modificacion seria conveniente a largo plazo, ya que generara una mayor simpleza en el desarrollo de otros elementos.
 
 
+### 19/06/18
 
+1) ¿En qué se trabajo ayer?
+Se implementaron las historias correspondientes a postularse a un viaje y a eliminar un vehiculo.
+
+2) ¿En qué estamos trabajando hoy?
+Se comenzo el desarrollo de la hisoria de usuario de dar de baja una postulcacion, y se avanzo con el publicar viaje.
+Luego de la charla realizada con la clienta, en base a los modificaciones pactadas en la historia de publicar viaje referidas a los viajes periodicos, se decidio modificar el diseño del modelo de datos, para mejorar la eficiencia y simplicidad del mismo.
+
+3) ¿Qué problemas impiden mi progreso?
+El desarrollo delpublicar viaje resulto complejo y llevo mas tiempo del esperado inicialmente.
+
+
+### 21/06/18
+
+1) ¿En qué se trabajo ayer?
+Se implemento la historia correspodiente a ver la lista de postulados a un viaje.
+
+2) ¿En qué estamos trabajando hoy? 
+Se estuvo trabajando en el ver publicacion, y en el eliminar y el aceptar postulados, se espera que en breve esten finalizados. 
+Se finalizo la publicacion de viajes.
+Se comenzo a desarrollar el listado de viajes publicados pendientes.
+
+3) ¿Qué problemas impiden mi progreso?
+No se presentaron problemas.
