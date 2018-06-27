@@ -149,7 +149,7 @@ No se presentaron problemas.
 
 1) ¿En qué se trabajo ayer?
 
-Se finalizo el desarrollo  de la historia de husuario correspondiente a la modificacion de viajes y al borrado de vehiculo.
+Se finalizo el desarrollo  de la historia de usuario correspondiente a la modificacion de viajes y al borrado de vehiculo.
 Se trabajo en la vista con la que se presentaran los comentarios, y se arreglaron otras cuestiones de diseno de la interfaz charlados con la clienta.
 
 2) ¿En qué estamos trabajando hoy?
