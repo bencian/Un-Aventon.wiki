@@ -145,13 +145,21 @@ No se presentaron problemas.
 
 
 
-### Domingo - 24/06/18
+### Lunes - 25/06/18
 
 1) ¿En qué se trabajo ayer?
 
+Se finalizo el desarrollo  de la historia de husuario correspondiente a la modificacion de viajes y al borrado de vehiculo.
+Se trabajo en la vista con la que se presentaran los comentarios, y se arreglaron otras cuestiones de diseno de la interfaz charlados con la clienta.
+
 2) ¿En qué estamos trabajando hoy?
 
-3) ¿Qué problemas impiden mi progreso? 
+Se termino de desarrollar la interfaz correspodiente al ver publicacion, y las funcionalidades para postularse a un viaje, dar de baja una postulacion y ver la lista de los postulados a un viaje.
+Se modifica la interfaz correspondiente a los viajes buscados, para que el usuario pueda acceder a la publicacion para ver los detalles, en vez de postularse directamente.
+
+3) ¿Qué problemas impiden mi progreso?
+
+No se presentaron problemas.
 
 
 
@@ -159,18 +167,13 @@ No se presentaron problemas.
 
 1) ¿En qué se trabajo ayer?
 
-Se finalizo el desarrollo  de la historia de husuario correspondiente a la modificacion de viajes
- y al borrado de vehiculo.
-Se trabajo en la vista con la que se presentaran los comentarios, y se arreglaron otras cuestiones
- de diseno de la interfaz charlados con la clienta.
+Se trabajo en el desarrollo de la vista de una publicacion y en algunas historias relacionadas a las postulaciones a los viajes.
 
 2) ¿En qué estamos trabajando hoy?
 
-Se termino de desarrollar la interfaz correspodiente al ver publicacion, y las funcionalidades para
- postularse a un viaje, dar de baja una postulacion y ver la lista de los postulados a un viaje.
-Se modifica la interfaz correspondiente a los viajes buscados, para que el usuario pueda acceder a 
-la publicacion para ver los detalles, en vez de postularse directamente.
+Se estuvo trabajando en la implementacion de la historia correspondiente a eliminar una publicacion propia, y a rechazar una postulacion, tanto aceptada como sin aceptar.
+Ademas se realizaron pequeños cambios en la interfaz y se realizo testeo de las funcionalidades implementadas el dia de ayer.
 
 3) ¿Qué problemas impiden mi progreso?
 
-No se presentaron problemas.
+Durante el desarrollo del eliminar publicacion surgieron detalles mas complejos de los esperado durante la estimacion.
