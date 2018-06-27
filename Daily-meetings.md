@@ -52,7 +52,7 @@ Se estuvo realizando refactoring del codigo.
 
 2) ¿En qué estamos trabajando hoy?
 
-Se continua trabajando en el refactoring del codigo, se espera finalizarlo en breve. Finalizado el refactoring se comenzara con la correccion de las historias de husuario rechazadas.
+Se continua trabajando en el refactoring del codigo, se espera finalizarlo en breve. Finalizado el refactoring se comenzara con la correccion de las historias de usuario rechazadas.
 
 3) ¿Qué problemas impiden nuestro progreso?
 
@@ -97,7 +97,7 @@ Durante la charla se detecto un problema en la implementacion del ver publicacio
 
 1) ¿En qué se trabajo ayer?
 
-Se estuvo trabajando en solucionar el error encontrado en el ver publicacion
+Se estuvo trabajando en solucionar el error encontrado en el ver publicacion.
 
 2) ¿En qué estamos trabajando hoy?
 
@@ -118,7 +118,7 @@ Se implementaron las historias correspondientes a postularse a un viaje y a elim
 
 2) ¿En qué estamos trabajando hoy?
 
-Se comenzo el desarrollo de la hisoria de usuario de dar de baja una postulcacion, y se avanzo con el publicar viaje.
+Se comenzo el desarrollo de la hisoria de usuario de dar de baja una postulacion, y se avanzo con el publicar viaje.
 Luego de la charla realizada con la clienta, en base a los modificaciones pactadas en la historia de publicar viaje referidas a los viajes periodicos, se decidio modificar el diseño del modelo de datos, para mejorar la eficiencia y simplicidad del mismo.
 
 3) ¿Qué problemas impiden mi progreso?
