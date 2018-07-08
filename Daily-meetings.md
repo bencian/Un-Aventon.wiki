@@ -177,3 +177,21 @@ Ademas se realizaron pequeños cambios en la interfaz y se realizo testeo de las
 3) ¿Qué problemas impiden mi progreso?
 
 Durante el desarrollo del eliminar publicacion surgieron detalles mas complejos de los esperado durante la estimacion.
+
+## Scrum 3:
+
+### Jueves - 05/07/18
+
+1) ¿En qué se trabajo ayer?
+
+Se hablo de corregir historias de usuario rechazadas, y tambien se discutio sobre cambios necesarios a la base de datos, para facilitar el trabajo necesario para el tercer sprint. Se hicieron modificaciones en las validaciones de publicar viaje, para asegurar que se pueda publicar el viaje solo en los casos en donde se debe.
+
+2) ¿En qué se trabajo hoy?
+
+Se realizo la planificacion del tercer y ultimo sprint. 
+En dicha planificacion fueron decididas y puntuadas las historias de usuario a mostrar en la demo del jueves 02/08/18.
+Fueron acomodados algunos detalles de la interfaz de publicar y buscar viajes, para que sea mas entendible.
+
+3) ¿Qué problemas impiden mi progreso?
+
+Se debe realizar un cambio en la base de datos para poder seguir adelante, lo cual sera trabajado en los proximos dias.
