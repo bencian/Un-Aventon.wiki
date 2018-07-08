@@ -190,8 +190,22 @@ Se hablo de corregir historias de usuario rechazadas, y tambien se discutio sobr
 
 Se realizo la planificacion del tercer y ultimo sprint. 
 En dicha planificacion fueron decididas y puntuadas las historias de usuario a mostrar en la demo del jueves 02/08/18.
-Fueron acomodados algunos detalles de la interfaz de publicar y buscar viajes, para que sea mas entendible.
+Fueron acomodados algunos detalles de la interfaz de viajes, para que sea mas entendible.
 
 3) ¿Qué problemas impiden mi progreso?
 
 Se debe realizar un cambio en la base de datos para poder seguir adelante, lo cual sera trabajado en los proximos dias.
+
+### Domingo - 08/07/18
+
+1) ¿En qué se trabajo ayer?
+
+Se modifico la base de datos de acuerdo a lo discutido anteriormente, se decidio eliminar la tabla viaje_periodico y la tabla dia_horario, unir las tablas viaje y viaje_ocasional en una sola llamada viaje, y se cambiaron nombres de campos para que su nombramiento sea mas legible. 
+
+2) ¿En qué se trabajo hoy?
+
+Se comenzo a acomodar el codigo para adaptarse al cambio de la base de datos, y se comenzaron las historias de usuario de buscar viaje, listar viajes futuros como copiloto y listar viajes hechos como piloto y copiloto. Se hicieron algunas pruebas sobre las validaciones de publicar viaje, sin encontrar errores. Se hizo grandes avances con preguntar y responder sobre un viaje.
+
+3) ¿Qué problemas impiden mi progreso?
+
+Faltan mas pruebas sobre la validacion de viajes periodicos, que tendran que ser realizadas para poder terminar dicha historia de usuario. 
