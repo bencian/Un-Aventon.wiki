@@ -214,7 +214,7 @@ Faltan mas pruebas sobre la validacion de viajes periodicos, que tendran que ser
 
 1) ¿En qué se trabajo ayer?
 
-Se realizo con exito el cambio en la base de datos, fueron terminadas las pruebas de validaciones de publicar viaje periodico...
+Se realizo con exito el cambio en la base de datos, fueron terminadas las pruebas de validaciones de publicar viaje periodico, dando resultados positivos. 
 
 2) ¿En qué se trabajo hoy?
  
