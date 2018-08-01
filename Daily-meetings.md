@@ -209,3 +209,13 @@ Se comenzo a acomodar el codigo para adaptarse al cambio de la base de datos, y 
 3) ¿Qué problemas impiden mi progreso?
 
 Faltan mas pruebas sobre la validacion de viajes periodicos, que tendran que ser realizadas para poder terminar dicha historia de usuario. 
+
+### Miercoles - 11/07/18
+
+1) ¿En qué se trabajo ayer?
+
+Se realizo con exito el cambio en la base de datos, fueron terminadas las pruebas de validaciones de publicar viaje periodico...
+
+2) ¿En qué se trabajo hoy?
+ 
+
