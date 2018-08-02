@@ -217,5 +217,81 @@ Faltan mas pruebas sobre la validacion de viajes periodicos, que tendran que ser
 Se realizo con exito el cambio en la base de datos, fueron terminadas las pruebas de validaciones de publicar viaje periodico, dando resultados positivos. 
 
 2) ¿En qué se trabajo hoy?
+
+Fueron finalizadas los listados de viajes hechos como piloto y copiloto, asi como tambien los listados de viajes como piloto pendientes y solicitudes como copiloto a futuro.
+
+3) ¿Qué problemas impiden mi progreso?
+
+No hubo problemas que impiedieron el progreso.
+
+### Viernes - 13/07/18 
+
+1) ¿En qué se trabajo ayer?
+
+Fueron iniciadas las historias relativas a las calificaciones de usuarios, y se hicieron correcciones sobre detalles visuales del perfil.
+
+2) ¿En qué se trabajo hoy?
+
+Se completaron correcciones de modificar viajes, y el boton para volver desde una busqueda de un viaje. Fueron avanzadas las historias de eliminar viajes y se discutio sobre la idea de modificar la bd, para solucionar problemas con el borrado logico de viajes con usuarios aceptados.  
+
+3) ¿Qué problemas impiden mi progreso?
+
+El borrado logico de viajes esta causando mas problemas de lo pensado debido a los cambios necesarios en la bd. Ademas se debe solucionar los campos a borrar para asegurar que no se creen inconsistencias. 
  
+### Miercoles - 18/07/18 
+
+1) ¿En qué se trabajo ayer?
+
+Se realizaron los cambios en la bd para solucionar los problemas mencionados, y ademas se agrego una tabla para manejar los pagos de viajes.
+
+2) ¿En qué se trabajo hoy?
+
+Se comenzo a trabajar sobre el pagado de viajes, y fueron avanzadas las calificaciones de usuarios.
+
+3) ¿Qué problemas impiden mi progreso?
+
+Estamos de vacaciones, por lo que el progreso se ralentizo un poco.
+
+### Miercoles - 25/07/18 
+
+1) ¿En qué se trabajo ayer?
+
+Se termino las historias de calificar usuarios. Fueron modificados los botones del perfil de ver viajes hechos y futuros, para acomodar mejor la sobrecarga de informacion del perfil. Fue puesta la funcionalidad de ver la calificacion en los lugares en donde se habia puesto un numero por defecto, como por ejemplo en ver viaje.
+
+2) ¿En qué se trabajo hoy?
+
+Se discutio la posible solucion a los reportes del sistema, sobre todo los errores que puede encontrarse un usuario al publicar un viaje. Se empezo la historia de ver un perfil ajeno, y se agregaron validaciones de la modificacion de un viaje.
+
+3) ¿Qué problemas impiden mi progreso?
+
+No hubieron problemas que impidieron el progreso.
+
+### Domingo - 29/07/18 
+
+1) ¿En qué se trabajo ayer?
+
+Se termino la funcionalidad de ver el perfil ajeno, y fue avanzado el manejo de mensajes de sistema.
+
+2) ¿En qué se trabajo hoy?
+
+Se agregaron validaciones del buscador de viajes, y se avanzo en la vista detallada de las calificaciones.
+
+3) ¿Qué problemas impiden mi progreso?
+
+Hubieron problemas con mostrar la informacion relevante para las calificaciones, y con conflictos de sobreescritura de mensajes del sistema.
+
+### Miercoles - 01/08/18 
+
+1) ¿En qué se trabajo ayer?
+
+Se solucionaron los problemas de la informacion mostrada en las calificaciones, y se acomodaron mas detalles visuales del perfil.
+
+2) ¿En qué se trabajo hoy?
+
+Luego de una reunion con el cliente, se hicieron las modificaciones habladas en dicha reunion, y se termino de mejorar e implementar la visualizacion completa de mensajes del sistema. Fue acomodada la funcionalidad de rechazar postulacion aceptada y de cancelar postulacion aceptada para que descuente bien la calificacion, acorde a la descripcion de la historia de usuario.
+
+3) ¿Qué problemas impiden mi progreso?
+
+No hubieron problemas.
+
 
